@@ -8,89 +8,76 @@
 {|
 !Параметр
 <br/>XML таг
-!Тип
-!Значение по умолчанию
+!Тип, значение по умолчанию
 !Описание
 |-
 |BE5_PROJECT_PATH
 <br/><code><projectPath></code>
-|File
-|"./"
+|File<br/>"./"
 |путь к каталогу с проектом be5
 |-
 |BE5_LOG_PATH
 <br/><code><logPath></code>
 |File
-| 
 |путь к каталогу с проектом be5 (без него ничего не заработает)
 |-
 |BE5_DEBUG
 <br/><code><debug></code>
-|boolean
-|false 
+|boolean<br/>false 
 |если "true", будет выводиться дополнительная отладочная информация в stderr
 |-
 |BE5_UNLOCK_PROTECTED_PROFILE
 <br/><code><unlockProtectedProfile></code>
-|boolean
-|false 
+|boolean<br/>false 
 |если "true", защищённый (protected) [[BeConnectionProfile|профиль соединения]] 
 будет использоваться без дополнительных подтверждений
 |-
-|colspan="4"|'''be5:sync'''
+|colspan="3"|'''be5:sync'''
 |-
 |BE5_FORCE_UPDATE
 <br/><code><forceUpdate></code>
-|boolean
-|false 
+|boolean<br/>false 
 |если "true", будут выполняться потенциально опасные изменения в схеме базы данных 
 (которые могут привести к потере пользовательских данных).
 |-
 |BE5_UPDATE_CLONES
 <br/><code><updateClones></code>
-|boolean
-|false 
+|boolean<br/>false 
 |если "true", изменения схемы коснутся также клонированных таблиц 
 (у которых численный суффикс добавлен к имени таблицы).
 |-
-|colspan="4"|'''be5:validate'''
+|colspan="3"|'''be5:validate'''
 |-
 |BE5_SKIP_VALIDATION
 <br/><code><skipValidation></code>
-|boolean
-|false
+|boolean<br/>false
 |если "true", пропустить собственно валидацию (но прочие команды из списка ниже будут выполняться).
 |-
 |BE5_RDBMS
 <br/><code><rdbmsName></code>
 |String
-|
 |валидация будет выполняться с использованием соответствующей СУБД (это может повлиять на выполнение условных секций в FTL, результат разворачивания макросов, включения extras и т. д.).
 <br/>Возможные значения: mysql/postgres/oracle/db2/sqlserver
 |-
 |BE5_CHECK_QUERY
 <br/><code><queryPath></code>
 |String
-|
 |"entity.query" — если задано, текст указанного запроса после выполнения FTL будет выведен на экран). 
 |-
 |BE5_CHECK_ROLES
 <br/><code><checkRoles></code>
-|boolean
-|false
+|boolean<br/>false
 |если "true", на экран будет выведен список ролей проекта, действующий в данных условиях. 
 Может пригодиться, если часть ролей устанавливается условно через extras и хочется проверить, правильно ли отработали условия.
 |-
 |BE5_CHECK_DDL
 <br/><code><ddlPath></code>
 |String
-|
 |entity — если задано, DDL, необходимый для создания указанной сущности будет выведен на экран. 
 |-
 |BE5_SAVE_PROJECT
 <br/><code><saveProject></code>
-|boolean
-|false
+|boolean<br/>false
 |если "true", проект будет пересохранён (только основной проект, без учёта подключенных модулей). 
 Могут быть отсортированы или переформатированы некоторые элементы проекта.
 |}
