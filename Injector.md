@@ -7,11 +7,12 @@
 Компоненты нельзя переопределять, только создавать новые.
 
 ### Пример файла context.yaml
-`context:
-  components:
-  - login: com.developmentontheedge.be5.modules.core.components.Login
-  - logout: com.developmentontheedge.be5.modules.core.components.Logout
-config:
-  com.developmentontheedge.be5.api.services.impl.LogConfigurator:
-    path: '/logging.properties'
-`
+
+
+    context:
+      components:
+      - login: com.developmentontheedge.be5.modules.core.components.Login
+      - logout: com.developmentontheedge.be5.modules.core.components.Logout
+    config:
+      com.developmentontheedge.be5.api.services.impl.LogConfigurator:
+        path: '/logging.properties'
