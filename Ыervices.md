@@ -12,4 +12,5 @@
 ## Logging
 LogConfigurator - загружает указанный в конфигурации файл настроек JUL 
 Далее для логирования в каждом классе создаётся 
+
 `public static final Logger log = Logger.getLogger(ClassName.class.getName());`
