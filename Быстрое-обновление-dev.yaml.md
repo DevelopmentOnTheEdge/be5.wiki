@@ -1,4 +1,5 @@
 Для быстрого обновления при разработке создайте файл **dev.yaml** в src/ с содержимым:
+Укажите правильные пути к вашему проекту и модулям.
 
     pathsToSourceProjects:
       - testBe5app: /home/uuinnk/workspace/github/testBe5app/project.yaml
