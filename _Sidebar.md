@@ -3,4 +3,5 @@
     * [[Компоненты|Компоненты]]
     * [[Сервисы|Сервисы]]
 * [[Модули|Модули]]
-* [[Быстрое обновление dev.yaml|Быстрое обновление dev.yaml]]
+* [[Hot reload - dev.yaml|Быстрое обновление dev.yaml]]
+* [[Deploy Maven|Deploy-Maven-based-war-file-to-Tomcat]]
