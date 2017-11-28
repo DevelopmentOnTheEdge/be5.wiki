@@ -1,4 +1,4 @@
-* [[Maven|Maven]]
+* [[Maven plugin|Maven plugin]]
 * [[Injector|Injector]]
     * [[Компоненты|Компоненты]]
     * [[Сервисы|Сервисы]]
