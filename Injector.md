@@ -9,8 +9,7 @@
 
     context:
       components:
-      - login: com.developmentontheedge.be5.modules.core.components.Login
-      - logout: com.developmentontheedge.be5.modules.core.components.Logout
+      - services: com.developmentontheedge.be5.modules.core.components.Services
     config:
       com.developmentontheedge.be5.api.services.impl.LogConfigurator:
         path: '/logging.properties'
