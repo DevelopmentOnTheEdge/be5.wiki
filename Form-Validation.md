@@ -19,7 +19,7 @@ VALIDATION_RULES = [unique("users")]
 ```
 
 ## STATUS
-```
+```groovy
 STATUS = "error"
 ```
 Предотвращает отправку формы, вместо этого на клиент возвращается форма, ошибка в поле подсвечивается.
@@ -28,7 +28,7 @@ STATUS = "error"
 
 
 ### Классы
-```
+```java
 com.developmentontheedge.beans.BeanInfoConstants
 com.developmentontheedge.be5.api.validation.rule.ValidationRules
 com.developmentontheedge.be5.api.validation.Validator
