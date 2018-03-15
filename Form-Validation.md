@@ -4,7 +4,7 @@ String VALIDATION_RULES = "validation-rules";
 String STATUS = "status";
 ```
 ## html5 
-https://developmentontheedge.github.io/beanexplorer-react/#/
+https://developmentontheedge.github.io/beanexplorer-react/#/validation
 
 ```groovy
 VALIDATION_RULES = [pattern('[A-Za-zА-Яа-яЁё]')]    
