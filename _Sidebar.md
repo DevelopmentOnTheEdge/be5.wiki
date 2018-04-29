@@ -1,7 +1,7 @@
 * [[Maven plugin|Maven plugin]]
-* [[Injector|Injector]]
-    * [[Компоненты|Компоненты]]
-    * [[Сервисы|Сервисы]]
+* [[Dependency Injection|Dependency Injection]]
+* [[Компоненты|Компоненты]]
+* [[Сервисы|Сервисы]]
 * Операции
     * [[Form-Validation|Form-Validation]]
 * [[Модули|Модули]]
