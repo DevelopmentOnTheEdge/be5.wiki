@@ -1,6 +1,10 @@
 Используется своя реализация DI. Базовая часть находится в пакете [inject](https://github.com/DevelopmentOnTheEdge/be5/tree/master/inject).
 
-Injector доступен компонентам, а в конструкторы сервисов инжектируются другие сервисы, Injector, Stage.
+Injector доступен компонентам. 
+В сервисах инжектируются другие сервисы, Injector, Stage.
+Constructor Injection
+
+Все сервисы - Singleton'ы.
 
 ### Stage
 в режиме PRODUCTION - все сервисы инициализируются на старте
