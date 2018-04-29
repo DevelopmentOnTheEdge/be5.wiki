@@ -1,8 +1,11 @@
 Используется своя реализация DI. Базовая часть находится в пакете [inject](https://github.com/DevelopmentOnTheEdge/be5/tree/master/inject).
 
 Injector доступен компонентам. 
-В сервисах инжектируются другие сервисы, Injector, Stage.
-Constructor Injection
+В сервисах инжектируются другие сервисы, Injector, Stage с помощью:
+* Constructor Injection
+* Property Injection
+  * com.developmentontheedge.be5.inject.Inject
+  * javax.inject.Inject
 
 Все сервисы - Singleton'ы.
 
