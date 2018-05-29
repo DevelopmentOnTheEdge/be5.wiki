@@ -1,5 +1,4 @@
 * [[Maven plugin|Maven plugin]]
-* [[Dependency Injection|Dependency Injection]]
 * [[Компоненты|Компоненты]]
 * [[Сервисы|Сервисы]]
 * Операции
