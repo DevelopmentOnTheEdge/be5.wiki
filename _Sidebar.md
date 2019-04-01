@@ -1,7 +1,7 @@
-* [[Maven plugin|Maven plugin]]
 * [[Модули|Модули]]
-* [[Компоненты|Компоненты]]
+* [[Maven plugin|Maven plugin]]
 * [[Сервисы|Сервисы]]
+* [[Компоненты|Компоненты]]
 * Операции
     * [[Form-Validation|Form-Validation]]
     * [[OperationResult|OperationResult]]
