@@ -8,5 +8,5 @@ FROM ...
 ```
 
 ---
-Документация по be3
-https://sites.google.com/a/developmentontheedge.com/wiki/home/proektnaadokumentacia/beanexplorer/beanexplorerdocrus/column-attributes/attribute-sql
+Документация по be3    
+[Атрибут &lt;sql/&gt;](https://sites.google.com/a/developmentontheedge.com/wiki/home/proektnaadokumentacia/beanexplorer/beanexplorerdocrus/column-attributes/attribute-sql)
