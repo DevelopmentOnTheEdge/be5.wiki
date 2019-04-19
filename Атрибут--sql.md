@@ -6,3 +6,7 @@ SELECT
     AS "Value;<nosort/>"
 FROM ...
 ```
+
+---
+Документация по be3
+https://sites.google.com/a/developmentontheedge.com/wiki/home/proektnaadokumentacia/beanexplorer/beanexplorerdocrus/column-attributes/attribute-sql
