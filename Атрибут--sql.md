@@ -1,7 +1,8 @@
 В BeanExplorer существует механизм встраиваемых подзапросов. С технической точки зрения, этот механизм скорее является механизмом placeholders, поскольку родительский запрос ничего не знает о дочерних подзапросах. Дочерние же подзапросы имеют доступ к значениям выбранным родительским запросом.
 ```sql
 SELECT
-some_column AS "___param",
-'<sql using="___param">SELECT COUNT(*) FROM comments WHERE col = ?</sql>' AS "Value;<nosort/>"
+  some_column AS "___param",
+  '<sql using="___param">SELECT COUNT(*) FROM comments WHERE col = ?</sql>'
+    AS "Value;<nosort/>"
 FROM ...
 ```
