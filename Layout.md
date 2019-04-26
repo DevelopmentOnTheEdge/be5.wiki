@@ -5,3 +5,10 @@
 | title             | переопределение генерированного по по умолчанию заголовка                                  |
 | mode              | "named" - выводить значение колонок по именам, по умолчанию это массив                     |
 | defaultPageLimit  | задание лимита записей по умолчанию                                                        |
+
+Примеры:
+```
+layout: '{"type":"modalForm"}'
+layout: '{"mode":"named"}'
+layout: '{"_displayType_":"galleries", "mode":"named", "defaultPageLimit": 30}'
+```
