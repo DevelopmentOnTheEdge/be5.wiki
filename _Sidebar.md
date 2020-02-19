@@ -1,7 +1,9 @@
 * [[Модули|Модули]]
 * [[Maven plugin|Maven plugin]]
 * [[Сервисы|Сервисы]]
-* [[Layout|Layout]]
+* Свойства
+    * [[Layout|Layout]]
+    * [[Other properties|Other-document-properties]]
 * Представления
     * [[Атрибуты Колонок|Атрибуты-Колонок]]
 * Операции
