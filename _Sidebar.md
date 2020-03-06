@@ -1,6 +1,8 @@
 * [[Модули|Модули]]
 * [[Maven plugin|Maven plugin]]
 * [[Сервисы|Сервисы]]
+* Схема данных
+    * [[Типы колонок|Типы-колонок]]
 * Свойства
     * [[Layout|Layout]]
     * [[Other properties|Other-document-properties]]
