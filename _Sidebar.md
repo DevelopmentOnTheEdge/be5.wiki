@@ -15,4 +15,4 @@
     * [[Hot reload - dev.yaml|Быстрое обновление dev.yaml]]
     * [[Deploy Maven|Deploy-Maven-based-war-file-to-Tomcat]]
 * Разное
-    * [[Profile|Profile]]
+    * [[Connection profile|Connection-Profile]]
