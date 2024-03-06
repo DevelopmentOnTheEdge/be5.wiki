@@ -133,14 +133,19 @@ mvn be5:generate-doc BE5_DOC_PATH=dir/projectDocs/source
 В нем указываются:
 * список диаграмм, которые нужно сгенерировать
 * таблицы, которые должны войти в каждую диаграмму
+* таблицы, которые можно включать в другие страницы документации.
 
 Пример .be5.yaml
 ```
-diagrams:                          # блок для спецификации диаграмм, содержит массив
-  - diagram_1:                     # название диаграммы, будет сгенерирован файл dir/projectDocs/source/be5/diagrams/diagram_1.puml
-      tables: [comments, entities] # список таблиц, которые будут включены в диаграмму.
+diagrams:                           # блок для спецификации диаграмм, содержит массив
+  - diagram_1:                      # название диаграммы, будет сгенерирован файл dir/projectDocs/source/be5/diagrams/diagram_1.puml
+      tables: [comments, entities]  # список таблиц, которые будут включены в диаграмму.
+
+nested_tables: [comments, entities] # список таблиц, для которых будут сгенерированы файлы для включения в отдельные страницы
 ```
 
-
-
-
+nested_tables - это отдельные файлы, генерируемые в dir/projectDocs/source/be5/tables/table_name.rstincl
+Такие файлы предназначены для включения в страницы документации:
+```
+.. include:: be5/tables/table_name.rstincl 
+```
