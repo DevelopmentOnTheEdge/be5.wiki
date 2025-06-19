@@ -1,5 +1,6 @@
 Welcome to the be5 wiki!
 
+[[Создание проекта]]   
 [[Модули|Модули]]  
 [[Maven plugin|Maven plugin]]  
 [[Сервисы|Сервисы]]  
