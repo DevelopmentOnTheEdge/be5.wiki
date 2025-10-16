@@ -2,6 +2,7 @@ Welcome to the be5 wiki!
 
 [[Создание проекта]]   
 [[Работа с проектом]]   
+[Локализация](l10n)   
 
 [[Модули|Модули]]  
 [[Maven plugin|Maven plugin]]  
