@@ -28,6 +28,6 @@ STATUS = "error"
 
 
 ### Классы
-com.developmentontheedge.beans.BeanInfoConstants    
-[com.developmentontheedge.be5.api.validation.rule.ValidationRules](https://github.com/DevelopmentOnTheEdge/be5/blob/master/server/src/main/java/com/developmentontheedge/be5/api/validation/Validator.java)    
-[com.developmentontheedge.be5.api.validation.Validator](https://github.com/DevelopmentOnTheEdge/be5/blob/master/server/src/main/java/com/developmentontheedge/be5/api/validation/rule/ValidationRules.java)    
+[com.developmentontheedge.beans.BeanInfoConstants](https://github.com/DevelopmentOnTheEdge/beanexplorer/blob/master/beans/src/main/java/com/developmentontheedge/beans/BeanInfoConstants.java)  
+[com.developmentontheedge.be5.operation.validation.ValidationRules](https://github.com/DevelopmentOnTheEdge/be5/blob/master/operation/src/main/java/com/developmentontheedge/be5/operation/validation/ValidationRules.java)   
+[com.developmentontheedge.be5.operation.validation.Validator](https://github.com/DevelopmentOnTheEdge/be5/blob/master/operation/src/main/java/com/developmentontheedge/be5/operation/validation/Validator.java)   
